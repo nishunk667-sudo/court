@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nisha Aznan Khan | Law Chambers Delhi</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;600&display=swap');
+        
+        :root {
+            --primary: #1a2e44;
+            --accent: #c5a059;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            scroll-behavior: smooth;
+        }
+
+        h1, h2, h3, .font-serif {
+            font-family: 'Playfair Display', serif;
+        }
+
+        .bg-primary { background-color: var(--primary); }
+        .text-primary { color: var(--primary); }
+        .bg-accent { background-color: var(--accent); }
+        .text-accent { color: var(--accent); }
+        .border-accent { border-color: var(--accent); }
+
+        .hero-gradient {
+            background: linear-gradient(rgba(26, 46, 68, 0.85), rgba(26, 46, 68, 0.85)), 
+                        url('https://images.unsplash.com/photo-1505664194779-8beaceb93744?auto=format&fit=crop&q=80&w=1920');
+            background-size: cover;
+            background-position: center;
+        }
+
+        .nav-link:after {
+            content: '';
+            display: block;
+            width: 0;
+            height: 2px;
+            background: var(--accent);
+            transition: width .3s;
+        }
+        .nav-link:hover:after { width: 100%; }
+
+        .card-hover:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-900">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 bg-white/95 backdrop-blur-md shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <div class="flex-shrink-0 flex items-center">
+                    <div class="text-2xl font-serif font-bold tracking-tight text-primary">
+                        NISHA AZNAN <span class="text-accent">KHAN</span>
+                        <p class="text-[10px] uppercase tracking-[0.2em] font-sans font-semibold">Advocate & Legal Consultant</p>
+                    </div>
+                </div>
+                <div class="hidden md:flex space-x-8 items-center">
+                    <a href="#home" class="nav-link text-sm font-semibold text-primary uppercase tracking-wider">Home</a>
+                    <a href="#practice" class="nav-link text-sm font-semibold text-primary uppercase tracking-wider">Services</a>
+                    <a href="#courts" class="nav-link text-sm font-semibold text-primary uppercase tracking-wider">Courts</a>
+                    <a href="#cases" class="nav-link text-sm font-semibold text-primary uppercase tracking-wider">Case Studies</a>
+                    <a href="#contact" class="bg-primary text-white px-6 py-2.5 rounded-sm text-sm font-bold hover:bg-slate-800 transition-colors uppercase tracking-widest">Consultation</a>
+                </div>
+                <div class="md:hidden">
+                    <button id="mobile-menu-button" class="text-primary p-2">
+                        <i class="fa-solid fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-slate-100 p-4 space-y-4 shadow-xl">
+            <a href="#home" class="block text-primary font-bold">Home</a>
+            <a href="#practice" class="block text-primary font-bold">Services</a>
+            <a href="#courts" class="block text-primary font-bold">All Delhi Courts</a>
+            <a href="#cases" class="block text-primary font-bold">Case Studies</a>
+            <a href="#contact" class="block text-accent font-bold">Book Consultation</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-gradient min-h-screen flex items-center pt-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-24 text-center md:text-left">
+            <div class="max-w-2xl">
+                <h2 class="text-accent font-semibold tracking-[0.3em] uppercase mb-4 text-sm md:text-base animate-pulse">Justice with Integrity • Expert Solutions</h2>
+                <h1 class="text-4xl md:text-7xl font-bold text-white mb-6 leading-tight">
+                    Professional Legal <br/><span class="text-accent">Representation</span> in Delhi.
+                </h1>
+                <p class="text-slate-300 text-lg md:text-xl mb-10 leading-relaxed font-light">
+                    Nisha Aznan Khan handles Civil, Criminal, and Court Marriage matters across all District Courts and High Court of Delhi.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center md:justify-start">
+                    <a href="#practice" class="bg-accent text-primary font-bold px-8 py-4 rounded-sm hover:bg-amber-500 transition-all flex items-center justify-center gap-2">
+                        OUR SERVICES <i class="fa-solid fa-arrow-right text-sm"></i>
+                    </a>
+                    <a href="tel:+919289224977" class="border border-white/30 text-white font-bold px-8 py-4 rounded-sm hover:bg-white/10 transition-all backdrop-blur-sm">
+                        CALL +91 9289224977
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="practice" class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-20">
+                <h2 class="text-3xl md:text-5xl font-bold text-primary mb-4">Our Services</h2>
+                <div class="w-24 h-1 bg-accent mx-auto mb-6"></div>
+                <p class="text-slate-500 max-w-2xl mx-auto text-lg">Specialized legal solutions for diverse legal needs in Delhi NCR.</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Criminal Law -->
+                <div class="bg-slate-50 p-8 rounded-sm border-t-4 border-accent card-hover transition-all">
+                    <i class="fa-solid fa-gavel text-primary text-3xl mb-6"></i>
+                    <h3 class="text-xl font-bold text-primary mb-4">Criminal Litigation</h3>
+                    <ul class="space-y-2 text-slate-600 text-sm">
+                        <li>• Regular & Anticipatory Bail</li>
+                        <li>• FIR Quashing (482 CrPC)</li>
+                        <li>• Criminal Trials & Appeals</li>
+                        <li>• Economic Offenses</li>
+                    </ul>
+                </div>
+
+                <!-- Civil Law -->
+                <div class="bg-slate-50 p-8 rounded-sm border-t-4 border-primary card-hover transition-all">
+                    <i class="fa-solid fa-scale-balanced text-primary text-3xl mb-6"></i>
+                    <h3 class="text-xl font-bold text-primary mb-4">Civil Litigation</h3>
+                    <ul class="space-y-2 text-slate-600 text-sm">
+                        <li>• Property & Land Disputes</li>
+                        <li>• Family & Matrimonial Law</li>
+                        <li>• Money Recovery Suits</li>
+                        <li>• Contractual Disputes</li>
+                    </ul>
+                </div>
+
+                <!-- Court Marriage -->
+                <div class="bg-slate-50 p-8 rounded-sm border-t-4 border-accent card-hover transition-all">
+                    <i class="fa-solid fa-file-contract text-primary text-3xl mb-6"></i>
+                    <h3 class="text-xl font-bold text-primary mb-4">Court Marriage</h3>
+                    <p class="text-slate-600 text-sm mb-4">Hassle-free legal assistance for Court Marriages & Registrations.</p>
+                    <ul class="space-y-2 text-slate-600 text-sm">
+                        <li>• Arya Samaj Marriage</li>
+                        <li>• Special Marriage Act (Notice)</li>
+                        <li>• Marriage Registration</li>
+                        <li>• Legal Documentation</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Delhi Courts Section -->
+    <section id="courts" class="py-16 bg-primary text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row items-center justify-between gap-12">
+                <div class="md:w-1/2">
+                    <h2 class="text-3xl font-bold mb-6">Serving All Courts in Delhi</h2>
+                    <p class="text-slate-400 mb-8">Nisha Aznan Khan provides effective legal counsel and representation across all major judicial complexes in the capital city.</p>
+                    <div class="grid grid-cols-2 gap-4">
+                        <div class="flex items-center gap-2"><i class="fa-solid fa-building-columns text-accent"></i> Saket Courts</div>
+                        <div class="flex items-center gap-2"><i class="fa-solid fa-building-columns text-accent"></i> Tis Hazari Courts</div>
+                        <div class="flex items-center gap-2"><i class="fa-solid fa-building-columns text-accent"></i> Patiala House</div>
+                        <div class="flex items-center gap-2"><i class="fa-solid fa-building-columns text-accent"></i> Rohini Courts</div>
+                        <div class="flex items-center gap-2"><i class="fa-solid fa-building-columns text-accent"></i> Dwarka Courts</div>
+                        <div class="flex items-center gap-2"><i class="fa-solid fa-building-columns text-accent"></i> Karkardooma</div>
+                        <div class="flex items-center gap-2 font-bold text-accent"><i class="fa-solid fa-landmark"></i> Delhi High Court</div>
+                    </div>
+                </div>
+                <div class="md:w-1/2 grid grid-cols-2 gap-4">
+                    <div class="aspect-video bg-slate-800 rounded flex items-center justify-center border border-slate-700 p-4 text-center">
+                        <span class="text-xs uppercase tracking-widest text-slate-400">Trusted in<br/><strong class="text-white text-lg">6+ District Courts</strong></span>
+                    </div>
+                    <div class="aspect-video bg-slate-800 rounded flex items-center justify-center border border-slate-700 p-4 text-center">
+                        <span class="text-xs uppercase tracking-widest text-slate-400">Available at<br/><strong class="text-white text-lg">Delhi High Court</strong></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Case Studies Section -->
+    <section id="cases" class="py-24 bg-slate-50 overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-5xl font-bold text-primary mb-4">Case Studies</h2>
+                <div class="w-24 h-1 bg-accent mx-auto mb-6"></div>
+                <p class="text-slate-500 max-w-2xl mx-auto">Proven track record across different legal domains.</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Case 1 -->
+                <div class="bg-white p-6 rounded-sm shadow-md hover:shadow-xl transition-all border-b-4 border-accent">
+                    <span class="text-xs font-bold text-accent tracking-widest uppercase">Criminal Law</span>
+                    <h4 class="text-xl font-bold text-primary mt-3 mb-4">High-Profile Economic Offense</h4>
+                    <p class="text-slate-600 text-sm leading-relaxed mb-6">
+                        Successfully secured anticipatory bail for a corporate client in a financial fraud case at Patiala House Courts.
+                    </p>
+                    <div class="text-xs font-semibold py-1 px-3 bg-slate-100 inline-block rounded-full">Bail Granted</div>
+                </div>
+
+                <!-- Case 2 -->
+                <div class="bg-white p-6 rounded-sm shadow-md hover:shadow-xl transition-all border-b-4 border-primary">
+                    <span class="text-xs font-bold text-primary tracking-widest uppercase">Court Marriage</span>
+                    <h4 class="text-xl font-bold text-primary mt-3 mb-4">Urgent Marriage Registration</h4>
+                    <p class="text-slate-600 text-sm leading-relaxed mb-6">
+                        Assisted an NRI couple in completing legal marriage formalities and registration within a record timeframe in Delhi.
+                    </p>
+                    <div class="text-xs font-semibold py-1 px-3 bg-slate-100 inline-block rounded-full">Registration Completed</div>
+                </div>
+
+                <!-- Case 3 -->
+                <div class="bg-white p-6 rounded-sm shadow-md hover:shadow-xl transition-all border-b-4 border-accent">
+                    <span class="text-xs font-bold text-accent tracking-widest uppercase">Civil Law</span>
+                    <h4 class="text-xl font-bold text-primary mt-3 mb-4">Property Partition Suit</h4>
+                    <p class="text-slate-600 text-sm leading-relaxed mb-6">
+                        Resolved a long-standing property dispute in Karkardooma Courts, securing the client's rightful inheritance share.
+                    </p>
+                    <div class="text-xs font-semibold py-1 px-3 bg-slate-100 inline-block rounded-full">Decree in Favor</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="py-16 bg-accent text-center">
+        <div class="max-w-7xl mx-auto px-4">
+            <h2 class="text-2xl md:text-4xl text-primary font-bold mb-8">Ready for a Legal Consultation?</h2>
+            <div class="flex flex-col items-center">
+                <a href="tel:+919289224977" class="inline-flex items-center gap-4 text-3xl md:text-5xl font-black text-primary hover:scale-105 transition-transform">
+                    <i class="fa-solid fa-phone-volume"></i> 9289224977
+                </a>
+                <p class="mt-4 text-primary font-semibold uppercase tracking-widest text-sm">Available across all Delhi District Courts</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-16">
+                <!-- Info -->
+                <div>
+                    <h2 class="text-3xl md:text-5xl font-bold text-primary mb-8">Contact Our Chambers</h2>
+                    <p class="text-slate-600 mb-10 text-lg leading-relaxed">
+                        Chamber based in Saket, practicing globally across Delhi. Visit us for expert legal advice on your matters.
+                    </p>
+                    
+                    <div class="space-y-8">
+                        <div class="flex gap-6 items-start">
+                            <div class="text-accent text-2xl mt-1"><i class="fa-solid fa-location-dot"></i></div>
+                            <div>
+                                <h4 class="font-bold text-primary uppercase tracking-tighter mb-1">Primary Chamber</h4>
+                                <p class="text-slate-600">157, Lawyers Block, Saket District Court,<br/>New Delhi, 110017</p>
+                            </div>
+                        </div>
+                        <div class="flex gap-6 items-start">
+                            <div class="text-accent text-2xl mt-1"><i class="fa-solid fa-scale-balanced"></i></div>
+                            <div>
+                                <h4 class="font-bold text-primary uppercase tracking-tighter mb-1">Courts Covered</h4>
+                                <p class="text-slate-600 text-sm italic">Saket, Tis Hazari, Patiala House, Rohini, Dwarka, Karkardooma & High Court</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="mt-12 h-64 bg-slate-200 rounded-sm overflow-hidden relative border border-slate-300">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3505.474665476567!2d77.21406457549688!3d28.525424775723963!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390ce1f0d2c67c57%3A0xc39265f7c320d75b!2sSaket%20District%20Court!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin" 
+                            width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                    </div>
+                </div>
+
+                <!-- Form -->
+                <div class="bg-white p-8 md:p-12 shadow-2xl rounded-sm border-t-8 border-accent">
+                    <h3 class="text-2xl font-bold text-primary mb-6">Book an Appointment</h3>
+                    <form id="contactForm" class="space-y-6">
+                        <div class="grid md:grid-cols-2 gap-6">
+                            <div>
+                                <label class="block text-xs font-bold uppercase tracking-widest text-slate-500 mb-2">Full Name</label>
+                                <input type="text" required class="w-full px-4 py-3 bg-slate-50 border border-slate-200 rounded-sm focus:outline-none focus:border-accent" placeholder="Your Name">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-bold uppercase tracking-widest text-slate-500 mb-2">Phone</label>
+                                <input type="tel" required class="w-full px-4 py-3 bg-slate-50 border border-slate-200 rounded-sm focus:outline-none focus:border-accent" placeholder="Phone Number">
+                            </div>
+                        </div>
+                        <div>
+                            <label class="block text-xs font-bold uppercase tracking-widest text-slate-500 mb-2">Matter Type</label>
+                            <select class="w-full px-4 py-3 bg-slate-50 border border-slate-200 rounded-sm focus:outline-none focus:border-accent">
+                                <option>Criminal Defense</option>
+                                <option>Civil/Property Dispute</option>
+                                <option>Court Marriage</option>
+                                <option>Marriage Registration</option>
+                            </select>
+                        </div>
+                        <button type="submit" class="w-full bg-primary text-white font-bold py-4 rounded-sm hover:bg-slate-800 transition-all uppercase tracking-[0.2em]">
+                            Submit Request
+                        </button>
+                    </form>
+                    <div id="formSuccess" class="hidden mt-6 p-4 bg-green-50 border border-green-200 text-green-700 text-sm rounded-sm">
+                        Thank you. We will call you back soon.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-primary pt-16 pb-8 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-3 gap-12 mb-12 text-center md:text-left">
+                <div>
+                    <div class="text-xl font-serif font-bold tracking-tight text-white mb-6">
+                        NISHA AZNAN <span class="text-accent">KHAN</span>
+                    </div>
+                    <p class="text-slate-400 text-sm leading-relaxed">
+                        Expert Advocacy in Civil, Criminal and Court Marriage Law across Delhi NCR.
+                    </p>
+                </div>
+                <div>
+                    <h4 class="text-accent font-bold uppercase tracking-widest text-xs mb-6">Courts Practice</h4>
+                    <p class="text-slate-400 text-sm">Saket | Tis Hazari | Patiala House | Rohini | Dwarka | Karkardooma | High Court of Delhi</p>
+                </div>
+                <div>
+                    <h4 class="text-accent font-bold uppercase tracking-widest text-xs mb-6">Contact Info</h4>
+                    <p class="text-slate-400 text-sm mb-2"><i class="fa-solid fa-phone text-accent mr-2"></i> +91 9289224977</p>
+                    <p class="text-slate-400 text-sm"><i class="fa-brands fa-whatsapp text-accent mr-2"></i> WhatsApp: 9289224977</p>
+                </div>
+            </div>
+            <div class="border-t border-slate-800 pt-8 text-center text-xs text-slate-500">
+                <p>&copy; 2024 Nisha Aznan Khan Law Chambers. Specialized Delhi Court Services.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            this.style.display = 'none';
+            document.getElementById('formSuccess').classList.remove('hidden');
+        });
+
+        const btn = document.getElementById('mobile-menu-button');
+        const menu = document.getElementById('mobile-menu');
+        btn.addEventListener('click', () => {
+            menu.classList.toggle('hidden');
+        });
+
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if(target) {
+                    window.scrollTo({
+                        top: target.offsetTop - 80,
+                        behavior: 'smooth'
+                    });
+                }
+                if(!menu.classList.contains('hidden')) menu.classList.add('hidden');
+            });
+        });
+    </script>
+</body>
+</html>
